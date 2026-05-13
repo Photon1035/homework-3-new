@@ -1,0 +1,15 @@
+{
+  "name": "js-lesson-3",
+  "version": "1.0.0",
+  "description": "Домашнє завдання №3: змінні, арифметичні та логічні операції, розгалуження, switch",
+  "main": "index.js",
+  "scripts": {
+    "arifmetics": "node arifmetics.js",
+    "logical": "node logical.js",
+    "decision-tree": "node decision-tree.js",
+    "switch": "node switch.js",
+    "all": "node arifmetics.js && node logical.js && node decision-tree.js && node switch.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
