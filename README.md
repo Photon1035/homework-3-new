@@ -29,3 +29,6 @@ npm run decision-tree
 npm run switch
 npm run all          # запустити всі по черзі
 ```
+
+## Homework 3
+Solution for lesson 3: variables, arithmetic, logical operations, if-else, switch.
