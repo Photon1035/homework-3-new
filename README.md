@@ -1,34 +1,42 @@
-# Домашнє завдання №3 — JavaScript
+# Homework 3 — JavaScript
 
-Проєкт містить чотири файли з вправами на основні теми JavaScript.
+Проєкт з домашнім завданням №3: змінні, арифметичні та логічні операції,
+розгалуження `if`/`else`, конструкція `switch`.
 
-## Структура проєкту
+## Структура
 
-- **arifmetics.js** — змінні різних типів та арифметичні операції над ними
-- **logical.js** — операції порівняння та логічні оператори
-- **decision-tree.js** — розгалужені конструкції `if` та `if-else if-else`
-- **switch.js** — конструкція `switch ... case`
+- `arifmetics.js` — змінні різних типів та арифметичні операції
+- `logical.js` — операції порівняння та логічні оператори
+- `decision-tree.js` — `if` та `if-else if-else`
+- `switch.js` — конструкція `switch ... case`
 
-## Запуск
-
-Окремо кожен файл:
-
-```bash
-node arifmetics.js
-node logical.js
-node decision-tree.js
-node switch.js
-```
-
-Або через npm-скрипти:
+## Установка залежностей
 
 ```bash
-npm run arifmetics
-npm run logical
-npm run decision-tree
-npm run switch
-npm run all          # запустити всі по черзі
+npm install
 ```
 
-## Homework 3
-Solution for lesson 3: variables, arithmetic, logical operations, if-else, switch.
+## Запуск файлів
+
+```bash
+npm run arifmetics       # запустити arifmetics.js
+npm run logical          # запустити logical.js
+npm run decision-tree    # запустити decision-tree.js
+npm run switch           # запустити switch.js
+npm run all              # запустити всі по черзі
+```
+
+## Лінтинг та форматування
+
+```bash
+npm run lint             # перевірити код ESLint'ом
+npm run lint:fix         # виправити автоматично
+npm run format           # відформатувати код через Prettier
+npm run format:check     # перевірити форматування без змін
+```
+
+## Стек
+
+- Node.js (ESM, `"type": "module"`)
+- ESLint 9 (flat config)
+- Prettier 3

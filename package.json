@@ -1,15 +1,32 @@
 {
-  "name": "js-lesson-3",
+  "name": "homework-3",
   "version": "1.0.0",
-  "description": "Домашнє завдання №3: змінні, арифметичні та логічні операції, розгалуження, switch",
+  "description": "Homework 3: variables, arithmetic and logical operations, if-else, switch",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "arifmetics": "node arifmetics.js",
     "logical": "node logical.js",
     "decision-tree": "node decision-tree.js",
     "switch": "node switch.js",
-    "all": "node arifmetics.js && node logical.js && node decision-tree.js && node switch.js"
+    "all": "node arifmetics.js && node logical.js && node decision-tree.js && node switch.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
+  "keywords": [
+    "javascript",
+    "homework",
+    "learning"
+  ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "@eslint/js": "^9.15.0",
+    "globals": "^15.12.0",
+    "prettier": "^3.3.3",
+    "eslint-config-prettier": "^9.1.0"
+  }
 }
